@@ -1,0 +1,7 @@
+streamlit==1.45.0
+anthropic==0.49.0
+python-dotenv==1.1.0
+pandas==2.2.3
+plotly==5.24.1
+scikit-learn==1.6.1
+nltk==3.9.1
